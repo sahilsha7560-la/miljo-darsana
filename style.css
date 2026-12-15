@@ -636,7 +636,7 @@ select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(
   .card{padding:26px 16px}
   .btn{padding:11px 20px;font-size:14px;letter-spacing:.12em}
   .btn.alt{margin-left:0;margin-right:0}
-  .band{height:300px}
+  .band{height:300px;background-attachment:scroll;background-position:center 35%}
   .band p{font-size:30px}
   .pre-scratch{padding:48px 18px 52px}
   .scratch-section{align-items:flex-start;padding:calc(100vw * .9) 18px 40px}

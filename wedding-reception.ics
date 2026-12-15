@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Miljo and Darsana//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Kolkata
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0530
+TZOFFSETTO:+0530
+TZNAME:IST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:reception-20270124@miljo-darsana
+DTSTAMP:20261215T000000Z
+SUMMARY:Wedding Reception — Miljo & Darsana
+DTSTART;TZID=Asia/Kolkata:20270124T180000
+LOCATION:The Theatre by CG\, Pudukad Center\, Thrissur
+DESCRIPTION:Wedding reception of Miljo & Darsana (6:00 PM onwards). Directions: https://www.google.com/maps/search/?api=1&query=The+Theatre+by+CG+Pudukad+Thrissur
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

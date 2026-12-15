@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Together with our families, we invite you to celebrate our wedding on 20 January 2027 at River Retreat, Cheruthuruthy.">
+<!-- NOTE: replace https://miljo-darsana.vercel.app with the final deployment domain (og:url, og:image, og:image:secure_url, twitter:image). -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://miljo-darsana.vercel.app/">
+<meta property="og:title" content="Miljo &amp; Darsana | 20 January 2027">
+<meta property="og:description" content="Together with our families, we invite you to celebrate our wedding on 20 January 2027 at River Retreat, Cheruthuruthy.">
+<meta property="og:image" content="https://miljo-darsana.vercel.app/og.jpg">
+<meta property="og:image:secure_url" content="https://miljo-darsana.vercel.app/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://miljo-darsana.vercel.app/og.jpg">
+<title>Miljo &amp; Darsana — Wedding Invitation</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Pinyon+Script&display=swap" rel="stylesheet">
+<script src="confetti.browser.min.js"></script>
+<script>window.confetti||document.write('<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"><\/script>')</script>
+<link rel="stylesheet" href="style.css">
+</head><body class="lock">
+
+<!-- ===== Cover / Envelope screen (shown first, unlocks on "Open Invitation") ===== -->
+<div id="cover"><div class="env">
+  <p class="eyebrow">You are invited</p>
+  <h1 class="script cover-names" style="margin:12px 0 0;color:var(--cream)">Miljo &amp; Darsana</h1>
+  <div class="seal script">M&amp;D</div>
+  <p class="sm" style="font-style:italic">20 January 2027</p>
+  <button class="btn" style="background:var(--tan);color:var(--deep);border-color:var(--tan)" onclick="openInv()">Open Invitation</button>
+</div></div>
+
+<!-- ===== Hero / Cover section: couple monogram, names, date and venue ===== -->
+<header class="hero-sec" id="top">
+  <div class="in">
+    <p class="eyebrow">The Wedding Of</p>
+    <div class="mono script" style="margin-top:12px">M<span>&amp;</span>D</div>
+    <div class="arch" role="img" aria-label="Two engraved wedding rings reading Miljo and Darsana, 20.01.2027, on golden sand at sunset"></div>
+    <h2 class="names script">Miljo &amp; Darsana</h2>
+    <p class="eyebrow" style="margin-top:10px">Wednesday · 20 · 01 · 2027</p>
+    <p class="sm place" style="font-style:italic;font-size:21px;margin-top:4px">Cheruthuruthy, Thrissur</p>
+    <p class="orn">✦ ✦ ✦</p>
+  </div>
+</header>
+
+<!-- ===== Verse section: scripture quote ===== -->
+<section class="cr fade"><div class="in">
+  <p class="orn" style="margin-top:0">✦</p>
+  <p style="font-size:26px;font-style:italic;line-height:1.4">“Two hearts, one beautiful journey, a lifetime of togetherness.”</p>
+</div></section>
+
+<!-- ===== Invitation section: groom's family, then bride's family ===== -->
+<section class="fade"><div class="in">
+  <p class="eyebrow">With the blessings of the Almighty and our elders</p>
+  <h2 style="margin:8px 0 4px">Two families, one joy</h2>
+  <p class="sm">Together with our beloved families, we cordially invite you to grace the auspicious occasion of our wedding with your esteemed presence and heartfelt prayers.</p>
+  <div class="card"><p class="lbl">The Groom</p>
+    <h2 class="script">Miljo</h2>
+    <p style="font-style:italic">Son of</p>
+    <p class="big">Mr. Biju K J &amp; Mrs. Shali Biju</p></div>
+  <p class="script" style="font-size:38px;color:var(--sage)">with</p>
+  <div class="card"><p class="lbl">The Bride</p>
+    <h2 class="script">Darsana</h2>
+    <p style="font-style:italic">Daughter of</p>
+    <p class="big">Mr. Manikandan &amp; Mrs. Smitha Manikandan</p>
+    <p class="sm">Chakkath House, Mullurkara P.O.,<br>Thrissur – 680583</p></div>
+</div></section>
+
+<!-- ===== Quote band: "Two hearts, one journey" ===== -->
+<div class="band"><p class="script fade">Two hearts, one journey</p></div>
+
+<!-- ===== Our Beautiful Journey ===== -->
+<section class="fade"><div class="in">
+  <p class="eyebrow">Together</p>
+  <h2 class="script j-title" style="margin:6px 0 22px;color:var(--wine)">Our Beautiful Journey</h2>
+  <img class="photo" src="assets/journey.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Miljo and Darsana sitting together outdoors under a night sky, smiling">
+  <p style="font-size:24px;font-style:italic;line-height:1.4;margin-top:28px">“From little moments to a lifetime of memories.”</p>
+</div></section>
+
+<!-- ===== Save the Date Intro section ===== -->
+<section class="pre-scratch fade"><div class="in">
+  <p class="eyebrow">The Countdown Begins</p>
+  <h2 class="script j-title">A Beautiful Beginning</h2>
+  <p class="orn" style="margin:8px 0 12px">✦ ✦ ✦</p>
+</div></section>
+
+<!-- ===== Save the Date: scratch card reveal + countdown timer ===== -->
+<section class="scratch-section fade"><div class="in">
+  <p class="eyebrow">Save the Date</p>
+  <h2 style="margin:6px 0">Scratch to Reveal</h2>
+  <p class="sm">Scratch the card to unveil our special day.</p>
+  <div class="sc" id="sc">
+    <p class="eyebrow" style="color:var(--cream)">We are getting married on</p>
+    <p class="script" style="font-size:42px;color:var(--tan);line-height:1.3;white-space:nowrap">20 January 2027</p>
+    <div id="cd"></div>
+    <canvas id="cv"></canvas>
+  </div>
+</div></section>
+
+<!-- ===== Programme & Location section: ceremony and reception venues with map links ===== -->
+<section id="location" class="fade"><div class="in">
+  <p class="eyebrow" style="color:var(--sage)">Wedding Programme &amp; Venue</p>
+  <h2>When &amp; Where</h2>
+  <div class="card"><p class="lbl">Wedding Ceremony</p>
+    <p class="big ev-d">Wednesday, 20 January 2027</p>
+    <p class="sm" style="font-style:italic">10:30 AM – 11:30 AM</p>
+    <p class="big" style="margin-top:14px">River Retreat</p>
+    <p class="sm">Cheruthuruthy, Thrissur</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=River+Retreat+Cheruthuruthy+Thrissur">Get Directions</a>
+    <a class="btn alt" href="wedding-ceremony.ics" download="Miljo-Darsana-Wedding-Ceremony.ics">Add to Calendar</a></div>
+  <div class="card"><p class="lbl">Wedding Reception</p>
+    <p class="big ev-d">Sunday, 24 January 2027</p>
+    <p class="sm" style="font-style:italic">6:00 PM onwards</p>
+    <p class="big" style="margin-top:14px">The Theatre by CG</p>
+    <p class="sm">Pudukad Center, Thrissur</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=The+Theatre+by+CG+Pudukad+Thrissur">Get Directions</a>
+    <a class="btn alt" href="wedding-reception.ics" download="Miljo-Darsana-Wedding-Reception.ics">Add to Calendar</a></div>
+</div></section>
+
+<!-- ===== RSVP section: reply form ===== -->
+<section class="cr fade" id="rsvp"><div class="in">
+  <p class="eyebrow">Kindly reply</p>
+  <h2>RSVP</h2>
+  <p class="sm">Your presence will make our day complete</p>
+  <div class="card"><form id="f">
+    <label for="n">Your name</label><input id="n" required placeholder="Enter your full name">
+    <label for="e">Event attending</label><select id="e"><option value="Both">Both events</option><option value="Wedding">Ceremony only (20 Jan)</option><option value="Reception">Reception only (24 Jan)</option></select>
+    <label for="a">Will you attend?</label><select id="a"><option value="Joyfully accept">Joyfully accept</option><option value="Regretfully decline">Regretfully decline</option></select>
+    <label for="g">Number of guests</label><input id="g" type="number" min="1" max="10" value="1">
+    <label for="m">Message (optional)</label><textarea id="m" rows="3" placeholder="Leave a blessing or note for the couple"></textarea>
+    <div style="text-align:center">
+      <button class="btn" type="submit">Submit RSVP</button>
+      <p id="rsvp-status" class="sm" style="margin-top:14px;display:none;font-weight:600"></p>
+    </div>
+  </form></div>
+</div></section>
+
+<!-- ===== Thank You section: closing note and best wishes ===== -->
+<section class="dk fade" id="closing" style="padding:84px 20px"><div class="in">
+  <p class="orn" style="margin-top:0">✦ ✦ ✦</p>
+  <h2 style="font-size:48px">Thank You</h2>
+  <p style="font-style:italic;margin:10px 0">Your presence is the greatest gift we would ask for.</p>
+  <p class="eyebrow" style="margin-top:34px">Sharing the Happiness</p>
+  <p class="big" style="color:var(--cream)">Sneha</p>
+  <p class="script" style="font-size:34px;color:var(--tan);margin-top:26px">Miljo &amp; Darsana</p>
+  <p class="eyebrow" style="margin-top:6px;color:var(--cream)">20.01.2027</p>
+</div></section>
+
+<!-- Floating music toggle button -->
+<button id="music-toggle" class="music-btn" aria-label="Toggle background music" style="display:none">
+  <svg class="music-icon-play" viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+    <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/>
+  </svg>
+  <svg class="music-icon-pause" viewBox="0 0 24 24" width="22" height="22" fill="currentColor" style="display:none">
+    <path d="M4.27 3L3 4.27l9 9v.28c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4v-1.73l4.73 4.73c-.24.08-.48.15-.73.2v2.04c.82-.16 1.58-.49 2.24-.96l2.46 2.46L21 20.73 4.27 3zM14 7h4V3h-6v5.18l2 2V7z"/>
+  </svg>
+</button>
+
+<audio id="bg-music" src="music.mp3" preload="auto" loop playsinline></audio>
+
+<script src="script.js"></script>
+</body></html>

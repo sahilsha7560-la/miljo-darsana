@@ -1,4 +1,4 @@
-var RSVP_ENDPOINT = ""; // SET ME: your own Google Apps Script web-app URL. While empty, nothing is sent. // SET ME: couple's WhatsApp number with country code, no + or spaces, e.g. 919876543210
+var RSVP_ENDPOINT = "https://script.google.com/macros/s/AKfycbwS7rCYODe2aIpqeH_z1AwLaXTUd5f_a2gmzO-7eXHC9QJISIysTMfQtLooc-Eh391dWw/exec";
 
 function $(i) {
   return document.getElementById(i);
